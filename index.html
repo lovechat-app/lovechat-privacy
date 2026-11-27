@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>私聊 Lovechat 隐私政策</title>
+<style>
+:root{--bg:#fff;--fg:#1d1d1f;--mute:#6e6e73;--line:#e5e5ea;--card:#f5f5f7}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f5f5f7;--mute:#a1a1a6;--line:#2c2c2e;--card:#1c1c1e}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:20px;margin:32px 0 8px}
+.meta{color:var(--mute);font-size:14px}
+.lead{background:var(--card);border-radius:14px;padding:16px;margin:20px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}th{color:var(--mute);font-weight:600}
+@media (max-width:560px){table,thead,tbody,tr,th,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--line);padding:8px 0}td{border:0;padding:2px 0}td:first-child{font-weight:600}}
+a{color:#0a84ff}hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+</style>
+</head>
+<body><main>
+<h1>私聊 Lovechat 隐私政策</h1>
+<p class="meta">生效日期：2026 年 11 月 27 日　·　联系邮箱：<a href="mailto:bdf241009@gmail.com">bdf241009@gmail.com</a></p>
+
+<div class="lead"><strong>一句话：</strong>你的消息、图片、语音、视频、文件、位置都在你的手机上<strong>端到端加密</strong>后才发出，只有你和对方的手机能解开。我们的服务器只负责转交，看不到内容。</div>
+
+<h2>我们的服务器存了什么、存多久</h2>
+<table>
+<thead><tr><th>存的东西</th><th>为什么要存</th><th>存多久</th></tr></thead>
+<tbody>
+<tr><td>账号编号和公钥（随机生成，不是手机号、不是邮箱）</td><td>让好友找到你、建立加密通道</td><td>直到你删除账号</td></tr>
+<tr><td>加密后的消息</td><td>对方不在线时先替他存着</td><td>对方取走后立刻删除；没人取的 30 天后删除</td></tr>
+<tr><td>加密后的附件（图片、语音、视频、文件）</td><td>同上</td><td>30 天后删除；发送者撤回时立刻删除</td></tr>
+<tr><td>推送令牌（苹果提供）</td><td>有新消息时叫醒你的手机；推送里不带消息内容和发件人</td><td>直到你删除账号或关闭通知</td></tr>
+<tr><td>邀请码 / 二维码的散列值</td><td>让别人用你的码加你</td><td>过期即删</td></tr>
+<tr><td>注册时的 IP 地址</td><td>防止批量注册</td><td>1 小时后删除</td></tr>
+<tr><td>举报记录（被举报人的账号编号、被举报消息的编号，不含内容）</td><td>处理骚扰和滥用</td><td>90 天后删除</td></tr>
+</tbody></table>
+<p><strong>我们不存：</strong>消息内容（只有我们解不开的密文）、你的手机号、邮箱、通讯录、好友名单（好友关系只在你的手机上）、你和谁聊过天的记录、访问日志里的 IP 地址。服务器运行日志只记录请求类型、是否成功和耗时，不记录 IP、账号编号或任何内容。</p>
+
+<h2>你手机上的数据</h2>
+<ul>
+<li>聊天记录、好友、收藏和密钥都存在你的手机里，用加密数据库保存。</li>
+<li>语音转文字、扫二维码都只在你的手机上处理，不上传。</li>
+<li>位置只在你主动「发送位置 / 共享实时位置」时使用，加密后发给对方。</li>
+<li><strong>分享城市</strong>（用于让好友看到你那里的天气）：默认关闭，由你逐个好友打开；只发送城市名和精确到约 10 公里的大致坐标，端到端加密，我们看不到。</li>
+<li><strong>分享 FaceTime</strong>：默认关闭，由你逐个好友打开；你填写的 FaceTime 账号只加密发给你选的好友。通话由苹果 FaceTime 完成，不经过我们。</li>
+<li><strong>链接预览</strong>：由发送方的手机生成并加密随消息发送，接收方不会因此访问那个网站；可以在设置里关闭。</li>
+</ul>
+
+<h2>会接触到数据的第三方</h2>
+<ul>
+<li><strong>不卖数据，不做广告，不追踪你。</strong>App 内没有任何广告或统计 SDK。</li>
+<li><strong>苹果推送服务（APNs）</strong>：只看到「有一条通知」，看不到内容和发件人。</li>
+<li><strong>苹果天气（WeatherKit）</strong>：你的手机直接向苹果查询某个大致位置的天气，不经过我们的服务器。</li>
+<li><strong>Cloudflare</strong>：我们使用 Cloudflare 转发网络请求。它能看到请求的时间、来源 IP、请求的接口和大小等元数据，看不到消息内容（端到端加密）。</li>
+<li>如果收到合法的法律要求，我们能提供的只有上面表格里的数据（多数是密文和随机编号）。</li>
+</ul>
+
+<h2>你的权利</h2>
+<ul>
+<li><strong>删除账号</strong>：设置 → 删除账号。立刻删除服务器上你的账号、公钥、推送令牌、邀请码、发给你但还没取的消息和你上传的附件，并清空你的手机。不可恢复。</li>
+<li><strong>只清这台手机</strong>：设置 → 删除本机所有数据（账号还在）。</li>
+<li><strong>举报并拉黑</strong>：在聊天信息页或长按消息即可举报；我们只收到账号编号和消息编号，看不到内容。</li>
+<li>其他问题请发邮件到 <a href="mailto:bdf241009@gmail.com">bdf241009@gmail.com</a>。</li>
+</ul>
+
+<h2>儿童</h2>
+<p>私聊不面向 13 岁以下儿童。</p>
+
+<h2>变更</h2>
+<p>政策有变化时，会在 App 里提示，并更新本页的生效日期。</p>
+
+<hr>
+<h2 lang="en">Summary in English</h2>
+<p lang="en">Lovechat is an end-to-end encrypted messenger. Messages, media, files and locations are encrypted on your device; our server only relays ciphertext and cannot read it. We store a random account ID and public keys, encrypted messages until delivered (max 30 days), encrypted attachments (30 days), push tokens, hashed invite codes, registration IP addresses (1 hour) and abuse reports containing only IDs (90 days). We do not store your phone number, email, contacts, friend list or message content, and we include no ads or analytics. Apple (APNs, WeatherKit) and Cloudflare (network relay, metadata only) process limited data as described above. You can delete your account in Settings at any time. Contact: <a href="mailto:bdf241009@gmail.com">bdf241009@gmail.com</a>.</p>
+</main></body></html>
